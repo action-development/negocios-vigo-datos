@@ -1,0 +1,19 @@
+sector,fichas,con_web_propia,sin_web,otro_enlace,con_web_propia_pct
+autoescuela,20,20,0,0,100.0
+clínica estética,20,20,0,0,100.0
+dentista,18,18,0,0,100.0
+inmobiliaria,20,20,0,0,100.0
+psicólogo,20,19,0,1,95.0
+óptica,20,19,1,0,95.0
+abogado,20,18,2,0,90.0
+academia de inglés,20,18,2,0,90.0
+gimnasio,19,17,2,0,89.5
+gestoría,20,16,4,0,80.0
+veterinario,20,16,3,1,80.0
+fisioterapeuta,20,15,3,2,75.0
+restaurante,20,15,5,0,75.0
+taller mecánico,20,14,6,0,70.0
+fontanero,19,12,6,1,63.2
+reformas,20,12,7,1,60.0
+peluquería,20,11,7,2,55.0
+total,336,280,48,8,83.3

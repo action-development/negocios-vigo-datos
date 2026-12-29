@@ -1,0 +1,21 @@
+indicador,descripcion,n,de,pct
+fichas_miradas,Fichas de Google Maps miradas (hasta 20 por sector),336,336,100.0
+con_web_propia,Fichas con web propia,280,336,83.3
+no_abren,Webs que no abrían ese día,8,280,2.9
+en_construccion,Webs en construcción,3,280,1.1
+portadas_leidas,Portadas distintas leídas (sin repetir las que comparten varias fichas),248,248,100.0
+sin_telefono_enlazado,Sin un teléfono que se pueda pulsar,79,248,31.9
+sin_ciudad_en_title,Sin «Vigo» en el título de la página,73,248,29.4
+sin_meta_description,Sin descripción para buscadores,34,248,13.7
+sin_h1,Sin encabezado principal (h1),31,248,12.5
+sin_viewport,Sin adaptar al móvil (sin etiqueta viewport),3,248,1.2
+sin_https,Sin conexión segura (https),3,248,1.2
+wordpress,Hechas con WordPress,149,248,60.1
+elementor,Con el maquetador Elementor,70,248,28.2
+pie_con_ano,Ponen un año en el pie,111,248,44.8
+pie_2023_o_antes,Año del pie: 2023 o anterior,26,111,23.4
+pagespeed_medidas,Webs medidas con PageSpeed Insights en móvil,42,42,100.0
+pagespeed_verde,Nota de 90 o más,15,42,35.7
+pagespeed_naranja,Nota de 50 a 89,25,42,59.5
+pagespeed_rojo,Nota por debajo de 50,2,42,4.8
+pagespeed_mediana,Nota mediana de rendimiento en móvil (sobre 100),80,42,
