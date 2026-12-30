@@ -1,0 +1,55 @@
+ciudad,busqueda,resenas_1,resenas_2,resenas_3,nota_1,nota_2,nota_3,mediana_1_a_3,mediana_4_a_20,fichas_leidas,fichas_sin_enlace_web
+A Coruña,restaurante a coruña,7900,3400,2500,4.5,4.8,4.6,3400,1600,20,
+A Coruña,gimnasio a coruña,67,150,228,4.6,4.8,4.6,150,162,20,1
+A Coruña,autoescuela a coruña,109,127,274,4.7,4.9,4.8,127,108,20,3
+A Coruña,dentista a coruña,853,798,344,4.9,4.9,4.9,798,205,20,0
+A Coruña,taller mecánico a coruña,195,135,102,4.7,4.9,4.6,135,81,20,12
+A Coruña,inmobiliaria a coruña,422,768,303,4.8,4.8,4.4,422,151,20,2
+A Coruña,fisioterapeuta a coruña,190,233,51,4.9,5.0,5.0,190,103,20,1
+A Coruña,abogado a coruña,467,528,371,4.7,4.8,4.8,467,165,20,0
+A Coruña,reformas a coruña,102,80,45,4.7,4.8,4.8,80,29,20,1
+Santiago de Compostela,restaurante santiago de compostela,7900,3300,5800,4.8,4.8,4.6,5800,2100,20,
+Santiago de Compostela,gimnasio santiago de compostela,376,2000,152,4.7,4.8,4.3,376,66,20,2
+Santiago de Compostela,autoescuela santiago de compostela,295,266,80,4.0,4.6,4.6,266,86,20,4
+Santiago de Compostela,dentista santiago de compostela,61,430,382,4.9,4.8,4.8,382,76,20,0
+Santiago de Compostela,taller mecánico santiago de compostela,151,509,166,4.8,4.4,4.7,166,90,20,5
+Santiago de Compostela,inmobiliaria santiago de compostela,446,236,169,4.5,4.7,4.8,236,78,20,1
+Santiago de Compostela,fisioterapeuta santiago de compostela,312,182,130,5.0,5.0,4.9,182,58,20,1
+Santiago de Compostela,abogado santiago de compostela,49,18,111,5.0,4.9,4.7,49,46,20,2
+Santiago de Compostela,reformas santiago de compostela,31,6,23,4.9,4.8,4.8,23,12,20,5
+Ourense,restaurante ourense,1300,1300,1400,4.8,4.5,4.6,1300,860,20,
+Ourense,gimnasio ourense,1600,1700,1300,4.9,4.7,4.9,1600,75,20,4
+Ourense,autoescuela ourense,590,256,239,4.9,4.9,4.9,256,42,20,8
+Ourense,dentista ourense,409,390,139,4.9,5.0,4.9,390,122,20,0
+Ourense,taller mecánico ourense,60,120,54,4.7,4.7,4.6,60,65,20,7
+Ourense,inmobiliaria ourense,351,146,504,4.5,4.3,4.8,351,93,20,0
+Ourense,fisioterapeuta ourense,266,310,400,4.9,4.7,5.0,310,30,20,7
+Ourense,abogado ourense,230,164,98,4.9,4.8,4.9,164,28,20,2
+Ourense,reformas ourense,20,6,29,5.0,4.5,5.0,20,12,20,6
+Lugo,restaurante lugo,3000,3600,2100,4.6,4.6,4.5,3000,995,20,
+Lugo,gimnasio lugo,350,151,428,4.9,4.6,4.0,350,109,20,1
+Lugo,autoescuela lugo,297,353,112,4.9,5.0,4.9,297,47,20,2
+Lugo,dentista lugo,104,153,451,5.0,4.9,4.9,153,65,20,0
+Lugo,taller mecánico lugo,48,49,36,5.0,4.8,5.0,48,80,20,11
+Lugo,inmobiliaria lugo,241,428,293,4.7,4.5,4.7,293,86,20,0
+Lugo,fisioterapeuta lugo,164,64,41,4.9,5.0,5.0,64,68,20,5
+Lugo,abogado lugo,185,255,80,4.7,4.8,5.0,185,41,20,4
+Lugo,reformas lugo,42,20,33,4.4,5.0,4.6,33,12,20,7
+Pontevedra,dentista pontevedra,1200,457,142,5.0,4.8,4.9,457,139,20,1
+Pontevedra,restaurante pontevedra,6100,1300,325,4.6,4.7,4.9,1300,771,20,
+Pontevedra,autoescuela pontevedra,608,647,287,4.9,4.8,4.9,608,132,20,3
+Pontevedra,inmobiliaria pontevedra,287,95,151,4.6,4.6,4.9,151,114,20,0
+Pontevedra,abogado pontevedra,132,159,75,4.9,4.9,5.0,132,69,20,3
+Pontevedra,fisioterapeuta pontevedra,167,75,143,5.0,4.8,4.9,143,33,20,0
+Pontevedra,taller mecánico pontevedra,498,255,119,4.8,4.7,4.7,255,82,20,8
+Pontevedra,reformas pontevedra,14,26,5,4.7,5.0,5.0,14,21,20,3
+Pontevedra,gimnasio pontevedra,198,780,697,3.9,4.9,4.0,697,90,20,4
+Ferrol,restaurante ferrol,3200,923,2000,4.6,4.7,4.6,2000,810,20,
+Ferrol,gimnasio ferrol,171,466,73,4.8,4.2,4.4,171,46,20,6
+Ferrol,autoescuela ferrol,275,267,87,4.8,4.8,4.5,267,102,17,1
+Ferrol,dentista ferrol,1000,208,12,4.9,4.8,5.0,208,57,20,1
+Ferrol,taller mecánico ferrol,68,37,67,4.4,4.8,4.8,67,115,20,9
+Ferrol,inmobiliaria ferrol,666,244,456,4.6,4.7,4.9,456,107,20,0
+Ferrol,fisioterapeuta ferrol,239,91,27,5.0,4.7,5.0,91,22,20,7
+Ferrol,abogado ferrol,202,188,52,5.0,5.0,4.6,188,15,20,4
+Ferrol,reformas ferrol,5,26,37,5.0,4.5,4.5,26,11,20,5
