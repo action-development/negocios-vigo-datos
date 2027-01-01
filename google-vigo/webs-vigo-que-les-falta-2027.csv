@@ -1,0 +1,10 @@
+indicador,descripcion,n,de,pct
+titular_sin_vigo,"El titular (h1) no dice «Vigo», o no hay titular",130,239,54.4
+titulo_sin_vigo,El título no dice «Vigo»,68,239,28.5
+sin_titular,No tienen titular (h1),39,239,16.3
+sin_descripcion,No tienen meta descripción,30,239,12.6
+titulo_sin_oficio,El título no dice a qué se dedican,15,239,6.3
+titulo_generico,El título empieza por «Inicio» o está vacío,16,239,6.7
+sin_mapa_web,No se encontró su mapa web (sitemap),16,239,6.7
+casi_sin_texto,Menos de 60 palabras antes de ejecutar la página,9,239,3.8
+cerradas,"El robots.txt, un noindex o una canónica a otra web impiden que salgan",1,239,0.4
