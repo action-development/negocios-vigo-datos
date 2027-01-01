@@ -5,7 +5,7 @@ Cuatro estudios sobre los negocios de Vigo que salen primero en Google, en 17 se
 | Estudio | El dato | Datos | Análisis | DOI |
 |:--|:--|:--|:--|:--|
 | Cómo son sus webs | El 17 % de las 336 fichas de Google miradas no lleva a una web propia | [`webs-vigo`](webs-vigo) | [Leer](https://actiondev.es/blog/webs-negocios-vigo) | [10.5281/zenodo.25711096](https://doi.org/10.5281/zenodo.25711096) |
-| Cookies y textos legales | El 31 % de 247 webs guarda cookies de medición o de publicidad sin permiso | [`cookies-vigo`](cookies-vigo) | [Leer](https://actiondev.es/blog/textos-legales-obligatorios-pagina-web) | [10.5281/zenodo.25772010](https://doi.org/10.5281/zenodo.25772010) |
+| Cookies y textos legales | El 31 % de 245 webs guarda cookies de medición o de publicidad sin permiso | [`cookies-vigo`](cookies-vigo) | [Leer](https://actiondev.es/blog/textos-legales-obligatorios-pagina-web) | [10.5281/zenodo.25772010](https://doi.org/10.5281/zenodo.25772010) |
 | Reseñas de los primeros de Google Maps | Reseñas y nota de las tres primeras fichas de 17 búsquedas en Vigo y de nueve en las otras seis ciudades gallegas | [`resenas-vigo`](resenas-vigo) | [Leer](https://actiondev.es/blog/cuantas-resenas-hacen-falta-google-maps) | [10.5281/zenodo.25711251](https://doi.org/10.5281/zenodo.25711251) |
 | A quién recomienda la IA | De 233 negocios nombrados por tres IA, solo 24 coinciden en todas | [`ia-vigo`](ia-vigo) | [Leer](https://actiondev.es/blog/como-aparecer-en-chatgpt) | [10.5281/zenodo.25717534](https://doi.org/10.5281/zenodo.25717534) |
 

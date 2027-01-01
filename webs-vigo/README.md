@@ -8,7 +8,7 @@ Cuántos negocios de Vigo enlazan una web propia desde su ficha de Google, secto
 
 - De 336 fichas, **280 enlazan una web propia (83 %)**, 48 no enlazan ninguna y 8 llevan a otra cosa (una red social, un chat o una página que no es del negocio).
 - En autoescuelas, clínicas estéticas, dentistas e inmobiliarias, todas las fichas leídas llevan a una web propia. En peluquerías, el 55 %.
-- De 248 portadas distintas, al 32 % le falta un teléfono con enlace para llamar y al 29 %, la palabra «Vigo» en el título.
+- De 246 portadas distintas, al 32 % le falta un teléfono con enlace para llamar y al 29 %, la palabra «Vigo» en el título.
 - El 60 % usa WordPress.
 - 42 webs medidas con PageSpeed Insights en el móvil: la nota mediana es 80 sobre 100.
 
@@ -30,6 +30,10 @@ El 28 de diciembre de 2026 se hicieron 17 búsquedas en google.es («autoescuela
 - Es la foto de un día y de los negocios que mejor salen en Google, no un censo de la ciudad.
 - Se miró solo la portada: una web puede tener el dato en otra página.
 - La nota de PageSpeed cambia unos puntos de una medición a otra.
+
+## Correcciones
+
+Versión 2026.2, del 2 de enero de 2027: tres webs que no cargaban se habían apuntado con los datos de otra. Una se ha corregido y las otras dos pasan a «no abren». Ningún porcentaje cambia más de un punto.
 
 ## Licencia y cita
 

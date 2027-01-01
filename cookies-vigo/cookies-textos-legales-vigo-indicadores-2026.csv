@@ -1,11 +1,11 @@
 indicador,descripcion,n,de,pct
-enlazan_los_tres_textos,"Webs cuya portada enlaza aviso legal, política de privacidad y política de cookies",194,247,78.5
-enlazan_uno_o_dos,"Webs que enlazan solo uno o dos de los tres textos, o los tienen sin enlace",35,247,14.2
-no_enlazan_ninguno,Webs que no enlazan ninguno de los tres textos,18,247,7.3
-guardan_cookies_sin_permiso,Webs que guardan cookies de medición o de publicidad sin que nadie haya aceptado nada,76,247,30.8
-con_aviso_sin_contestar,"De esas, las que tenían el aviso de cookies en pantalla sin contestar",60,76,78.9
-google_analytics_sin_permiso,"De esas, las que guardaban cookies de Google Analytics",57,76,75.0
-publicidad_sin_permiso,"Webs que guardan cookies de publicidad (Google Ads, Meta, TikTok…) sin permiso",27,247,10.9
-textos_leidos_por_dentro,Webs cuyos textos legales se pudieron leer por dentro,135,247,54.7
-citan_la_ley_derogada,"De esas, las que todavía citan la Ley Orgánica 15/1999, derogada en 2018",9,135,6.7
-huecos_de_plantilla,"De esas, las que conservan huecos de la plantilla sin rellenar",5,135,3.7
+enlazan_los_tres_textos,"Webs cuya portada enlaza aviso legal, política de privacidad y política de cookies",193,245,78.8
+enlazan_uno_o_dos,"Webs que enlazan solo uno o dos de los tres textos, o los tienen sin enlace",34,245,13.9
+no_enlazan_ninguno,Webs que no enlazan ninguno de los tres textos,18,245,7.3
+guardan_cookies_sin_permiso,Webs que guardan cookies de medición o de publicidad sin que nadie haya aceptado nada,75,245,30.6
+con_aviso_sin_contestar,"De esas, las que tenían el aviso de cookies en pantalla sin contestar",59,75,78.7
+google_analytics_sin_permiso,"De esas, las que guardaban cookies de Google Analytics",56,75,74.7
+publicidad_sin_permiso,"Webs que guardan cookies de publicidad (Google Ads, Meta, TikTok…) sin permiso",26,245,10.6
+textos_leidos_por_dentro,Webs cuyos textos legales se pudieron leer por dentro,133,245,54.3
+citan_la_ley_derogada,"De esas, las que todavía citan la Ley Orgánica 15/1999, derogada en 2018",9,133,6.8
+huecos_de_plantilla,"De esas, las que conservan huecos de la plantilla sin rellenar",5,133,3.8
